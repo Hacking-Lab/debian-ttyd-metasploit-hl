@@ -27,6 +27,7 @@ RUN apt-get update && apt-get install -y \
     hydra \
     nmap \
     curl \
+    dnsutils \
     ca-certificates \
     gnupg \
     && rm -rf /var/lib/apt/lists/*
