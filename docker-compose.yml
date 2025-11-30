@@ -1,0 +1,11 @@
+
+services:
+  debian-ttyd-metasploit-hl:
+    build: .
+    image: hackinglab/debian-ttyd-metasploit-hl:latest
+    environment:
+      - HL_USER_USERNAME=root
+      #- HL_USER_PASSWORD=compass
+      #- HL_ROOT_PASSWORD=<change-me>
+    ports:
+      - 7681:7681
